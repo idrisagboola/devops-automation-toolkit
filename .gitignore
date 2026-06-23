@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Credentials / secrets (never commit real values)
+*.env
+!*.env.example
+*.pem
+*.key
+*.pfx
+credentials
+.aws/
+.azure/
+azureauth.json
+*.tfvars
+!*.tfvars.example
+
+# Output / reports
+*.log
+reports/
+*.csv
+*.json.out
+*.tmp
+output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# PowerShell
+*.ps1xml.bak
